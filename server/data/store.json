@@ -1,0 +1,1464 @@
+{
+  "users": [
+    {
+      "_id": "user_1781787631903_546cc9923f342",
+      "fullName": "Test Student",
+      "email": "test1781787631780@example.com",
+      "passwordHash": "$2b$10$eel/IUmckY3cMzG589TTwuqaGE.Q8sYXabQT2DdDWf3aAXueZ2Fbi"
+    },
+    {
+      "_id": "user_1781787907437_5778cc26a6f8b",
+      "fullName": "B.Mahammad Inthiyaz",
+      "email": "24eg105m19@anurag.edu.in",
+      "passwordHash": "$2b$10$mzl6Vr.dxTRoMxz1EPupsOhz0urKnK.k7pydMh2K.DJtO1xdVX41q"
+    },
+    {
+      "_id": "user_1781788776056_7513ea60a05768",
+      "fullName": "Updated Student",
+      "email": "quality1781788775872@example.com",
+      "passwordHash": "$2b$10$UYi6PL/30RDFXjKKxszJ4eNSACyYJ0M2KhuCu4q6I7N0KOoZ6QU6K",
+      "settings": {
+        "notifications": false,
+        "lightTheme": true,
+        "progressPreference": "milestone"
+      }
+    }
+  ],
+  "roadmaps": [
+    {
+      "title": "Frontend developer Roadmap",
+      "style": "Deep Mastery",
+      "inputs": {
+        "careerGoal": "Frontend developer",
+        "skillPercentages": "React 60%, CSS 70%",
+        "aiTools": "ChatGPT",
+        "skills": "React, CSS",
+        "topicsMastered": "Components",
+        "languages": "English",
+        "timeline": {
+          "customDays": "",
+          "type": "medium"
+        },
+        "completedCourses": "JS Basics"
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781787631997-0",
+          "name": "Semantic HTML",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781787631997-1",
+          "name": "Responsive CSS",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781787631997-2",
+          "name": "JavaScript fundamentals",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781787631997-3",
+          "name": "React state",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781787631997-4",
+          "name": "API integration",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781787631997-5",
+          "name": "Portfolio project",
+          "duration": "10 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781787631997-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781787631997-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781787631997-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-08-17",
+      "durationDays": 60,
+      "completionEstimate": "60 days",
+      "userId": "user_1781787631903_546cc9923f342",
+      "chosen": true,
+      "completedTopics": [
+        "topic-0-1781787631997-0"
+      ],
+      "_id": "roadmap_1781787631997_295032153d0af"
+    },
+    {
+      "title": "Frontend developer Roadmap",
+      "style": "Fast Track",
+      "inputs": {
+        "careerGoal": "Frontend developer",
+        "skillPercentages": "React 60%, CSS 70%",
+        "aiTools": "ChatGPT",
+        "skills": "React, CSS",
+        "topicsMastered": "Components",
+        "languages": "English",
+        "timeline": {
+          "customDays": "",
+          "type": "medium"
+        },
+        "completedCourses": "JS Basics"
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781787631997-0",
+          "name": "Semantic HTML",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781787631997-1",
+          "name": "Responsive CSS",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781787631997-2",
+          "name": "JavaScript fundamentals",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781787631997-3",
+          "name": "React state",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781787631997-4",
+          "name": "API integration",
+          "duration": "10 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781787631997-5",
+          "name": "Portfolio project",
+          "duration": "10 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781787631997-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781787631997-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781787631997-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-08-17",
+      "durationDays": 60,
+      "completionEstimate": "60 days",
+      "userId": "user_1781787631903_546cc9923f342",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781787631997_6d7ba06713a408"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Project First",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781788135976-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788135976-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788135976-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788135976-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788135976-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788135976-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788135977-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788135977-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788135977-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [
+        "topic-0-1781788135976-0"
+      ],
+      "_id": "roadmap_1781788135977_825b5e25d4132"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Balanced",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781788135977-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788135977-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788135977-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788135977-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788135977-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788135977-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788135977-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788135977-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788135977-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788135977_53f0e22cc49a3"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Project First",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781788255143-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788255143-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788255143-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788255143-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788255143-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788255143-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788255143-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788255143-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788255143-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788255143_255afd48d2c398"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Balanced",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781788255143-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788255143-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788255143-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788255143-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788255143-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788255143-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788255143-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788255143-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788255143-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788255143_975acec186ec9"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Deep Mastery",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781788257322-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788257322-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788257322-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788257322-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788257322-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788257322-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788257322-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788257322-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788257322-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788257322_19cce3a5ef8e6"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Fast Track",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781788257322-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788257322-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788257322-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788257322-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788257322-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788257322-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788257322-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788257322-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788257322-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788257322_3520dae11b289"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Deep Mastery",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781788258924-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788258924-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788258924-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788258924-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788258924-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788258924-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788258924-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788258924-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788258924-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788258924_5b89d477022ce8"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Fast Track",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781788258924-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788258924-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788258924-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788258924-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788258924-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788258924-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788258924-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788258924-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788258924-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788258924_2661605181372"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Fast Track",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-0-1781788260969-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788260969-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788260969-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788260969-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788260969-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-0-1781788260969-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788260969-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788260969-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788260969-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788260969_92d54673f2dce8"
+    },
+    {
+      "title": "frontend developer Roadmap",
+      "style": "Project First",
+      "inputs": {
+        "skills": "python,html,dbms,css",
+        "skillPercentages": "python-100,html-80,css-70,dbms-60",
+        "languages": "english",
+        "aiTools": "chatgpt",
+        "completedCourses": "python dbms basics",
+        "topicsMastered": "html,css",
+        "careerGoal": "frontend developer",
+        "timeline": {
+          "type": "short",
+          "customDays": null
+        }
+      },
+      "topics": [
+        {
+          "id": "topic-1-1781788260969-0",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788260969-1",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788260969-2",
+          "name": "JavaScript fundamentals",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788260969-3",
+          "name": "React state",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788260969-4",
+          "name": "API integration",
+          "duration": "5 days",
+          "completed": false
+        },
+        {
+          "id": "topic-1-1781788260969-5",
+          "name": "Portfolio project",
+          "duration": "5 days",
+          "completed": false
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788260969-0",
+          "title": "Responsive CSS checkpoint",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788260969-1",
+          "title": "React state checkpoint",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788260969-2",
+          "title": "Portfolio project checkpoint",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-18",
+      "durationDays": 30,
+      "completionEstimate": "30 days",
+      "userId": "user_1781787907437_5778cc26a6f8b",
+      "chosen": true,
+      "completedTopics": [
+        "topic-1-1781788260969-0",
+        "topic-1-1781788260969-1"
+      ],
+      "_id": "roadmap_1781788260969_a7529b71959e1"
+    },
+    {
+      "title": "Frontend developer Roadmap",
+      "style": "Fast Track",
+      "intensity": "High",
+      "inputs": {
+        "careerGoal": "Frontend developer",
+        "skillPercentages": "React 60%, CSS 70%",
+        "aiTools": "ChatGPT",
+        "skills": "React, CSS",
+        "topicsMastered": "Components",
+        "languages": "English",
+        "timeline": {
+          "customDays": "",
+          "type": "medium"
+        },
+        "completedCourses": "JS Basics"
+      },
+      "topics": [
+        {
+          "id": "topic-fast-track-1781788776150-0",
+          "name": "JavaScript fundamentals",
+          "duration": "6 days",
+          "startDate": "2026-06-18",
+          "endDate": "2026-06-24",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-1",
+          "name": "React state",
+          "duration": "6 days",
+          "startDate": "2026-06-24",
+          "endDate": "2026-06-30",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-2",
+          "name": "API integration",
+          "duration": "6 days",
+          "startDate": "2026-06-30",
+          "endDate": "2026-07-06",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-3",
+          "name": "Portfolio project",
+          "duration": "6 days",
+          "startDate": "2026-07-06",
+          "endDate": "2026-07-12",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-4",
+          "name": "Semantic HTML",
+          "duration": "5 days",
+          "startDate": "2026-07-12",
+          "endDate": "2026-07-17",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-5",
+          "name": "Responsive CSS",
+          "duration": "5 days",
+          "startDate": "2026-07-17",
+          "endDate": "2026-07-22",
+          "intensity": "High",
+          "completed": false
+        },
+        {
+          "id": "topic-fast-track-1781788776150-6",
+          "name": "Interview preparation",
+          "duration": "5 days",
+          "startDate": "2026-07-22",
+          "endDate": "2026-07-27",
+          "intensity": "High",
+          "completed": false
+        }
+      ],
+      "weeklyStructure": [
+        {
+          "week": "Week 1",
+          "focus": "JavaScript fundamentals",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 2",
+          "focus": "React state",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 3",
+          "focus": "API integration",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 4",
+          "focus": "Portfolio project",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 5",
+          "focus": "Semantic HTML",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 6",
+          "focus": "Responsive CSS",
+          "output": "Quick deliverable"
+        },
+        {
+          "week": "Week 7",
+          "focus": "Interview preparation",
+          "output": "Quick deliverable"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-0-1781788776150-0",
+          "title": "Fast Track: JavaScript fundamentals",
+          "targetDate": "2026-06-24",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788776150-1",
+          "title": "Fast Track: React state",
+          "targetDate": "2026-06-30",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788776150-2",
+          "title": "Fast Track: API integration",
+          "targetDate": "2026-07-06",
+          "encouragement": "Keep moving"
+        },
+        {
+          "id": "milestone-0-1781788776150-3",
+          "title": "Fast Track: Portfolio project",
+          "targetDate": "2026-07-12",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-0-1781788776150-4",
+          "title": "Fast Track: Semantic HTML",
+          "targetDate": "2026-07-17",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-0-1781788776150-5",
+          "title": "Fast Track: Responsive CSS",
+          "targetDate": "2026-07-22",
+          "encouragement": "Keep moving"
+        },
+        {
+          "id": "milestone-0-1781788776150-6",
+          "title": "Fast Track: Interview preparation",
+          "targetDate": "2026-07-27",
+          "encouragement": "Good progress"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-07-27",
+      "durationDays": 39,
+      "completionEstimate": "39 days",
+      "userId": "user_1781788776056_7513ea60a05768",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788776150_bd7feea0c9d41"
+    },
+    {
+      "title": "Frontend developer Roadmap",
+      "style": "Balanced",
+      "intensity": "Steady",
+      "inputs": {
+        "careerGoal": "Frontend developer",
+        "skillPercentages": "React 60%, CSS 70%",
+        "aiTools": "ChatGPT",
+        "skills": "React, CSS",
+        "topicsMastered": "Components",
+        "languages": "English",
+        "timeline": {
+          "customDays": "",
+          "type": "medium"
+        },
+        "completedCourses": "JS Basics"
+      },
+      "topics": [
+        {
+          "id": "topic-balanced-1781788776150-0",
+          "name": "Semantic HTML",
+          "duration": "8 days",
+          "startDate": "2026-06-18",
+          "endDate": "2026-06-26",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-1",
+          "name": "Responsive CSS",
+          "duration": "8 days",
+          "startDate": "2026-06-26",
+          "endDate": "2026-07-04",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-2",
+          "name": "JavaScript fundamentals",
+          "duration": "8 days",
+          "startDate": "2026-07-04",
+          "endDate": "2026-07-12",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-3",
+          "name": "React state",
+          "duration": "9 days",
+          "startDate": "2026-07-12",
+          "endDate": "2026-07-21",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-4",
+          "name": "API integration",
+          "duration": "9 days",
+          "startDate": "2026-07-21",
+          "endDate": "2026-07-30",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-5",
+          "name": "Portfolio project",
+          "duration": "8 days",
+          "startDate": "2026-07-30",
+          "endDate": "2026-08-07",
+          "intensity": "Steady",
+          "completed": false
+        },
+        {
+          "id": "topic-balanced-1781788776150-6",
+          "name": "Interview preparation",
+          "duration": "8 days",
+          "startDate": "2026-08-07",
+          "endDate": "2026-08-15",
+          "intensity": "Steady",
+          "completed": false
+        }
+      ],
+      "weeklyStructure": [
+        {
+          "week": "Week 1",
+          "focus": "Semantic HTML",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 2",
+          "focus": "Responsive CSS",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 3",
+          "focus": "JavaScript fundamentals",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 4",
+          "focus": "React state",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 5",
+          "focus": "API integration",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 6",
+          "focus": "Portfolio project",
+          "output": "Guided checkpoint"
+        },
+        {
+          "week": "Week 7",
+          "focus": "Interview preparation",
+          "output": "Guided checkpoint"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-1-1781788776150-0",
+          "title": "Balanced: Responsive CSS",
+          "targetDate": "2026-07-04",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-1-1781788776150-1",
+          "title": "Balanced: React state",
+          "targetDate": "2026-07-21",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-1-1781788776150-2",
+          "title": "Balanced: Portfolio project",
+          "targetDate": "2026-08-07",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-08-17",
+      "durationDays": 60,
+      "completionEstimate": "60 days",
+      "userId": "user_1781788776056_7513ea60a05768",
+      "chosen": true,
+      "completedTopics": [],
+      "_id": "roadmap_1781788776150_b0fbeaf12f145"
+    },
+    {
+      "title": "Frontend developer Roadmap",
+      "style": "Deep Mastery",
+      "intensity": "Deep",
+      "inputs": {
+        "careerGoal": "Frontend developer",
+        "skillPercentages": "React 60%, CSS 70%",
+        "aiTools": "ChatGPT",
+        "skills": "React, CSS",
+        "topicsMastered": "Components",
+        "languages": "English",
+        "timeline": {
+          "customDays": "",
+          "type": "medium"
+        },
+        "completedCourses": "JS Basics"
+      },
+      "topics": [
+        {
+          "id": "topic-deep-mastery-1781788776150-0",
+          "name": "Semantic HTML",
+          "duration": "16 days",
+          "startDate": "2026-06-18",
+          "endDate": "2026-07-04",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-1",
+          "name": "Responsive CSS",
+          "duration": "14 days",
+          "startDate": "2026-07-04",
+          "endDate": "2026-07-18",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-2",
+          "name": "JavaScript fundamentals",
+          "duration": "13 days",
+          "startDate": "2026-07-18",
+          "endDate": "2026-07-31",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-3",
+          "name": "React state",
+          "duration": "12 days",
+          "startDate": "2026-07-31",
+          "endDate": "2026-08-12",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-4",
+          "name": "API integration",
+          "duration": "12 days",
+          "startDate": "2026-08-12",
+          "endDate": "2026-08-24",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-5",
+          "name": "Interview preparation",
+          "duration": "10 days",
+          "startDate": "2026-08-24",
+          "endDate": "2026-09-03",
+          "intensity": "Deep",
+          "completed": false
+        },
+        {
+          "id": "topic-deep-mastery-1781788776150-6",
+          "name": "Portfolio project",
+          "duration": "10 days",
+          "startDate": "2026-09-03",
+          "endDate": "2026-09-13",
+          "intensity": "Deep",
+          "completed": false
+        }
+      ],
+      "weeklyStructure": [
+        {
+          "week": "Week 1",
+          "focus": "Semantic HTML",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 2",
+          "focus": "Responsive CSS",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 3",
+          "focus": "JavaScript fundamentals",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 4",
+          "focus": "React state",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 5",
+          "focus": "API integration",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 6",
+          "focus": "Interview preparation",
+          "output": "Practice and review"
+        },
+        {
+          "week": "Week 7",
+          "focus": "Portfolio project",
+          "output": "Practice and review"
+        }
+      ],
+      "milestones": [
+        {
+          "id": "milestone-2-1781788776150-0",
+          "title": "Deep Mastery: Responsive CSS",
+          "targetDate": "2026-07-18",
+          "encouragement": "Good progress"
+        },
+        {
+          "id": "milestone-2-1781788776150-1",
+          "title": "Deep Mastery: React state",
+          "targetDate": "2026-08-12",
+          "encouragement": "Milestone completed"
+        },
+        {
+          "id": "milestone-2-1781788776150-2",
+          "title": "Deep Mastery: Interview preparation",
+          "targetDate": "2026-09-03",
+          "encouragement": "Keep moving"
+        }
+      ],
+      "startDate": "2026-06-18",
+      "endDate": "2026-09-13",
+      "durationDays": 87,
+      "completionEstimate": "87 days",
+      "userId": "user_1781788776056_7513ea60a05768",
+      "chosen": false,
+      "completedTopics": [],
+      "_id": "roadmap_1781788776150_16e17036cae51"
+    }
+  ]
+}

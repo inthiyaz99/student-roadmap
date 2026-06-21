@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    @apply bg-canvas font-sans text-ink antialiased;
+  }
+
+  ::selection {
+    @apply bg-secondary text-primary;
+  }
+}
+
+@layer components {
+  .app-shell {
+    @apply mx-auto flex min-h-screen w-full max-w-7xl flex-col px-5 py-4 sm:px-7 lg:px-8;
+  }
+
+  .glass-panel {
+    @apply border border-border bg-section/90 shadow-card backdrop-blur-xl;
+  }
+
+  .soft-ring {
+    @apply ring-1 ring-border;
+  }
+}
